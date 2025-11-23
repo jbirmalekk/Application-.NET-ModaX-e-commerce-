@@ -1,0 +1,73 @@
+@model IEnumerable<WebApplication2.Models.Review>
+
+@{
+    ViewData["Title"] = "Modération des Avis";
+}
+
+<h1>Modération des Avis</h1>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Aucun avis en attente de modération.</div>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Produit</th>
+                <th>Utilisateur</th>
+                <th>Note</th>
+                <th>Commentaire</th>
+                <th>Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var review in Model)
+            {
+                <tr>
+                    <td>@review.Product?.Name</td>
+                    <td>@review.UserId</td>
+                    <td>
+                        @for (int i = 1; i <= 5; i++)
+                        {
+                            if (i <= review.Rating)
+                            {
+                                <i class="fas fa-star text-warning"></i>
+                            }
+                            else
+                            {
+                                <i class="far fa-star text-warning"></i>
+                            }
+                        }
+                        (@review.Rating/5)
+                    </td>
+                    <td>@(review.Comment ?? "Aucun commentaire")</td>
+                    <td>@review.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                    <td>
+                        <form method="post" asp-action="Approve" asp-route-id="@review.ReviewId" class="d-inline">
+                            <button type="submit" class="btn btn-sm btn-success">
+                                <i class="fas fa-check"></i> Approuver
+                            </button>
+                        </form>
+                        <form method="post" asp-action="Reject" asp-route-id="@review.ReviewId" class="d-inline">
+                            <button type="submit" class="btn btn-sm btn-danger" 
+                                    onclick="return confirm('Êtes-vous sûr de vouloir rejeter cet avis ?');">
+                                <i class="fas fa-times"></i> Rejeter
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+
+

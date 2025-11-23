@@ -1,0 +1,850 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\migrations\\20251116214637_addcheckoutsecurise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251116214637_addcheckoutsecurise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\migrations\\20251116214804_addstocketcommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251116214804_addstocketcommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\migrations\\20251116214546_addvariantesproduits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251116214546_addvariantesproduits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\admin\\editrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\admin\\editrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\admin\\editusersinrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\admin\\editusersinrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\admin\\listroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\admin\\listroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\viewmodels\\editroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\viewmodels\\editroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\viewmodels\\userroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\viewmodels\\userroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\wwwroot\\js\\customscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\wwwroot\\js\\customscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\admin\\createrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\admin\\createrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\viewmodels\\createviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\viewmodels\\createviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\migrations\\20251009204000_addphotopathtoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251009204000_addphotopathtoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\migrations\\20251020201039_majidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251020201039_majidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\migrations\\20251116214735_addcomptesclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251116214735_addcomptesclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\migrations\\20251116201812_addreviewstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251116201812_addreviewstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\services\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\services\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\controllers\\paniercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\paniercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\emails\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\emails\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\services\\irazorviewtostringrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\irazorviewtostringrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\services\\razorviewtostringrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\razorviewtostringrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\models\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|c:\\users\\user\\onedrive\\bureau\\master2\\.net\\webapplication2\\webapplication2\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C8F2182-D7FE-4885-835B-E5CBBE4F73C7}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Repositories\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\IOrderRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Repositories\\IOrderRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:00:27.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication2\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeToolTip": "WebApplication2\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-14T21:22:37.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAF8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:01:14.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:00:48.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Order\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Order\\Details.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Order\\Details.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Order\\Details.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T21:02:14.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\SmtpSettings.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\SmtpSettings.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\SmtpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:36:13.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\IEmailSender.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\IEmailSender.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\IEmailSender.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\IEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:36:23.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\EmailSender.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\EmailSender.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:36:37.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PanierController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\PanierController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\PanierController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\PanierController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\PanierController.cs",
+              "ViewState": "AgIAAFsBAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:37:07.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "WebApplication2\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:35:51.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T20:42:15.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RazorViewToStringRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\RazorViewToStringRenderer.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\RazorViewToStringRenderer.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\RazorViewToStringRenderer.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\RazorViewToStringRenderer.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAEBVwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:38:36.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IRazorViewToStringRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\IRazorViewToStringRenderer.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\IRazorViewToStringRenderer.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Services\\IRazorViewToStringRenderer.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\IRazorViewToStringRenderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:38:22.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrderConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Emails\\OrderConfirmation.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Emails\\OrderConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Emails\\OrderConfirmation.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Emails\\OrderConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T20:38:08.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAIIBAAAAAAAAAAAAAIIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:06:39.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T13:53:06.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T20:54:52.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251116214546_addVariantesProduits.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214546_addVariantesProduits.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251116214546_addVariantesProduits.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214546_addVariantesProduits.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251116214546_addVariantesProduits.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:45:47.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251116214637_addCheckoutSecurise.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214637_addCheckoutSecurise.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251116214637_addCheckoutSecurise.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214637_addCheckoutSecurise.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251116214637_addCheckoutSecurise.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:46:38.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251116214804_addStockEtCommandes.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214804_addStockEtCommandes.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251116214804_addStockEtCommandes.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214804_addStockEtCommandes.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251116214804_addStockEtCommandes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:48:04.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20251116214735_addComptesClients.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214735_addComptesClients.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251116214735_addComptesClients.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116214735_addComptesClients.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251116214735_addComptesClients.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T21:47:36.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20251116201812_AddReviewsTable.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116201812_AddReviewsTable.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251116201812_AddReviewsTable.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251116201812_AddReviewsTable.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251116201812_AddReviewsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:18:13.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CouponController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\CouponController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\CouponController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\CouponController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\CouponController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T21:47:18.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WebApplication2\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WebApplication2\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-10T21:46:21.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Panier.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Panier.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Panier.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Panier.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Panier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:47:47.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAuwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:06:41.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T18:46:30.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "WebApplication2\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "WebApplication2\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-20T22:09:21.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:03:05.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\EditRole.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Admin\\EditRole.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\EditRole.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Admin\\EditRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T18:05:44.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:56:29.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAmwF4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:55:34.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EditRoleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\EditRoleViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\ViewModels\\EditRoleViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\EditRoleViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\ViewModels\\EditRoleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:54:30.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EditUsersInRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\EditUsersInRole.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Admin\\EditUsersInRole.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\EditUsersInRole.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Admin\\EditUsersInRole.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBJwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T18:17:23.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ListRoles.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\ListRoles.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Admin\\ListRoles.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\ListRoles.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Admin\\ListRoles.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T21:52:43.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserRoleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\UserRoleViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\ViewModels\\UserRoleViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\UserRoleViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\ViewModels\\UserRoleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:54:05.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\CreateRole.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Admin\\CreateRole.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Admin\\CreateRole.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Admin\\CreateRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T21:49:29.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CustomScript.js",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\wwwroot\\js\\CustomScript.js",
+              "RelativeDocumentMoniker": "WebApplication2\\wwwroot\\js\\CustomScript.js",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\wwwroot\\js\\CustomScript.js",
+              "RelativeToolTip": "WebApplication2\\wwwroot\\js\\CustomScript.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-20T22:09:57.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:23:10.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20251020201039_MajIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251020201039_MajIdentity.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251020201039_MajIdentity.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251020201039_MajIdentity.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251020201039_MajIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:10:40.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T20:43:01.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T20:37:26.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T21:07:08.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\CreateViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\ViewModels\\CreateViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\CreateViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\ViewModels\\CreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T08:06:48.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T21:14:38.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T21:04:15.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Models\\Category.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T21:14:22.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwC8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T14:01:18.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EditViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\EditViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\ViewModels\\EditViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\ViewModels\\EditViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\ViewModels\\EditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:57:30.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:44:56.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251009204000_AddPhotoPathToProducts.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251009204000_AddPhotoPathToProducts.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251009204000_AddPhotoPathToProducts.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Bureau\\Master2\\.Net\\WebApplication2\\WebApplication2\\Migrations\\20251009204000_AddPhotoPathToProducts.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251009204000_AddPhotoPathToProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:40:01.054Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
